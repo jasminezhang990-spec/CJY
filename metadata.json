@@ -1,0 +1,6 @@
+{
+  "name": "错题举一反三打印机",
+  "description": "全科通用错题学习与变式练习打印工具，支持拍照 OCR 识别错题、提取核心知识点、生成带易错点解析的 3 道举一反三变式题、错题本管理及 A4 高清 PDF 打印。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
